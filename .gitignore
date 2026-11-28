@@ -1,0 +1,20 @@
+# Keine vertraulichen oder lokalen Daten in das öffentliche Repository
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.p8
+secrets/
+credentials/
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+backups/
+logs/
+.venv/
+__pycache__/
